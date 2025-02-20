@@ -66,6 +66,11 @@ Inside the project folder, run the following steps:
 ```ssh
 ./vendor/bin/sail artisan passport:client --client
 ```
+
+#### 5.5 - Generate JWT Secret key
+```ssh
+./vendor/bin/sail artisan jwt:secret
+```
 Answer the requested questions in the terminal to finish the configuration. <br/>
 _Suggested Answers:_
 
