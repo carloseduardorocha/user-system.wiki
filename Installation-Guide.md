@@ -58,19 +58,24 @@ Inside the project folder, run the following steps:
 ./vendor/bin/sail artisan key:generate
 ```
 
-#### 5.3 - Install Laravel Passport
+#### 5.3 - Generate JWT Secret key
+
+```ssh
+./vendor/bin/sail artisan jwt:secret
+```
+
+#### 5.4 - Install Laravel Passport
+
 ```ssh
 ./vendor/bin/sail artisan passport:install
 ```
-#### 5.4 - Setup Laravel Passport
+
+#### 5.5 - Setup Laravel Passport
+
 ```ssh
 ./vendor/bin/sail artisan passport:client --client
 ```
 
-#### 5.5 - Generate JWT Secret key
-```ssh
-./vendor/bin/sail artisan jwt:secret
-```
 Answer the requested questions in the terminal to finish the configuration. <br/>
 _Suggested Answers:_
 
