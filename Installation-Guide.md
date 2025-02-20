@@ -42,7 +42,7 @@ Start the container by running the following command:
 ./vendor/bin/sail up -d
 ```
 
-### 5 - Run migrations and generate the application key
+### 5 - Run migrations, generate the application key, generate the JWT secret and setup Laravel Passport
 
 Inside the project folder, run the following steps:
 
@@ -151,4 +151,4 @@ By running `sail composer qa`, you ensure that your code is properly formatted, 
 ***
 
 ## Got any questions? Watch the tutorial video!
-* If you have any doubts during the installation process, check out our tutorial video for a detailed step-by-step guide. [Watch the tutorial video here](https://www.loom.com/share/7109214b320646688352f8b9b2308332?sid=fa9ab1f4-2910-4c0d-aec4-55332f1bc2b4)
+* If you have any doubts during the installation process, check out our tutorial video for a detailed step-by-step guide. [Watch the tutorial video here](https://www.loom.com/share/f6aac788143e4333af7dbaf73c9c90b5?sid=b8621f6e-947c-4680-b440-adda2bb71cdf)
