@@ -14,7 +14,7 @@ This project supports two types of authentication:
 
 ---
 
-## 🚀 Laravel Passport Endpoints
+## 🚀 Laravel Passport Endpoints [TUTORIAL VIDEO](https://www.loom.com/share/735afd06516b4c9db8c9acf22ae7821b?sid=9c05ac26-91d8-4392-bd45-312c44586d0f)
 
 ### 📌 Create User
 **Endpoint:** `/v1/create`  
@@ -96,7 +96,7 @@ This project supports two types of authentication:
 
 ---
 
-## 🔑 JWT Token Endpoints
+## 🔑 JWT Token Endpoints [TUTORIAL VIDEO](https://www.loom.com/share/34832d0f8883413bbf8ed07153b93678?sid=5278c121-2629-456f-9989-51e6e0c24095)
 
 ### 📌 Get User Information
 **Endpoint:** `/v1/me`  
