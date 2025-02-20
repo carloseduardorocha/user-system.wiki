@@ -64,16 +64,16 @@ Inside the project folder, run the following steps:
 ./vendor/bin/sail artisan jwt:secret
 ```
 
-#### 5.4 - Install Laravel Passport
-
-```ssh
-./vendor/bin/sail artisan passport:install
-```
-
-#### 5.5 - Setup Laravel Passport
+#### 5.4 - Setup Laravel Passport
 
 ```ssh
 ./vendor/bin/sail artisan passport:client --client
+```
+
+#### 5.5 - Deploying Laravel Passport Keys
+
+```ssh
+./vendor/bin/sail artisan passport:keys --force
 ```
 
 Answer the requested questions in the terminal to finish the configuration. <br/>
