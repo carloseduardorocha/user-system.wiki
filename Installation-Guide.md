@@ -116,7 +116,7 @@ DB_PASSWORD=password
 To run all quality assurance checks, use the following command:
 
 ```bash
-sail composer qa
+./vendor/bin/sail composer qa
 ```
 
 This command executes the following tools:
