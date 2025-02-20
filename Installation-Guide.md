@@ -70,12 +70,6 @@ Inside the project folder, run the following steps:
 ./vendor/bin/sail artisan passport:client --client
 ```
 
-#### 5.5 - Deploying Laravel Passport Keys
-
-```ssh
-./vendor/bin/sail artisan passport:keys --force
-```
-
 Answer the requested questions in the terminal to finish the configuration. <br/>
 _Suggested Answers:_
 
@@ -85,6 +79,11 @@ What should we name the client?
 ``` 
 🚨 **Warning:** Save the generated client id and secret to use on API Auth Request: `/oauth/token`
 
+#### 5.5 - Deploying Laravel Passport Keys
+
+```ssh
+./vendor/bin/sail artisan passport:keys --force
+```
 
 ### 6 - Set up the local environment
 
